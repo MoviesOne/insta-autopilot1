@@ -17,7 +17,8 @@
    "key": "numbers",
    "label": "Channel numbers and best time",
    "about": "fresh views, the posting slot",
-   "state": "waiting"
+   "state": "running",
+   "started": "2026-12-04T11:38:36+00:00"
   },
   {
    "key": "write",
@@ -214,5 +215,5 @@
    "took": 63.0
   }
  ],
- "updated": "2026-12-04T11:38:34+00:00"
+ "updated": "2026-12-04T11:38:36+00:00"
 }
