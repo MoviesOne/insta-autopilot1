@@ -8,8 +8,10 @@
    "key": "setup",
    "label": "Set up the studio",
    "about": "ffmpeg, the renderer, Claude Code",
-   "state": "running",
-   "started": "2026-12-05T17:25:06+00:00"
+   "state": "done",
+   "started": "2026-12-05T17:25:06+00:00",
+   "ended": "2026-12-05T17:25:53+00:00",
+   "detail": "ffmpeg, renderer, Claude Code"
   },
   {
    "key": "numbers",
@@ -248,5 +250,5 @@
    "took": 63.0
   }
  ],
- "updated": "2026-12-05T17:25:06+00:00"
+ "updated": "2026-12-05T17:25:53+00:00"
 }
