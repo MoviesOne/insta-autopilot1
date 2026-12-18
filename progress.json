@@ -1,26 +1,21 @@
 {
- "run_id": "50086263717",
- "run_url": "https://github.com/MoviesOne/insta-autopilot1/actions/runs/50086263717",
- "started": "2026-12-17T15:17:28+00:00",
+ "run_id": "50210651877",
+ "run_url": "https://github.com/MoviesOne/insta-autopilot1/actions/runs/50210651877",
+ "started": "2026-12-18T02:36:29+00:00",
  "status": "running",
  "stages": [
   {
    "key": "setup",
    "label": "Set up the studio",
    "about": "ffmpeg, the renderer, Claude Code",
-   "state": "done",
-   "started": "2026-12-17T15:17:28+00:00",
-   "ended": "2026-12-17T15:18:34+00:00",
-   "detail": "ffmpeg, renderer, Claude Code"
+   "state": "running",
+   "started": "2026-12-18T02:36:29+00:00"
   },
   {
    "key": "numbers",
    "label": "Channel numbers and best time",
    "about": "fresh views, the posting slot",
-   "state": "done",
-   "started": "2026-12-17T15:18:36+00:00",
-   "ended": "2026-12-17T15:18:38+00:00",
-   "detail": "slots: 19:00 IST (set by you: one reel a day at 7:00 PM Nepal time (6:45 PM IST))"
+   "state": "waiting"
   },
   {
    "key": "write",
@@ -84,6 +79,18 @@
   }
  ],
  "history": [
+  {
+   "run_id": "50086263717",
+   "run_url": "https://github.com/MoviesOne/insta-autopilot1/actions/runs/50086263717",
+   "started": "2026-12-17T15:17:28+00:00",
+   "updated": "2026-12-17T15:18:38+00:00",
+   "status": "running",
+   "word": null,
+   "hook": null,
+   "publish_at": null,
+   "detail": null,
+   "took": null
+  },
   {
    "run_id": "49967355946",
    "run_url": "https://github.com/MoviesOne/insta-autopilot1/actions/runs/49967355946",
@@ -251,19 +258,7 @@
    "publish_at": null,
    "detail": "14 approved reels are already waiting (max 3); nothing to make",
    "took": 58.0
-  },
-  {
-   "run_id": "48535201096",
-   "run_url": "https://github.com/MoviesOne/insta-autopilot1/actions/runs/48535201096",
-   "started": "2026-12-10T11:25:35+00:00",
-   "updated": "2026-12-10T11:25:41+00:00",
-   "status": "failed",
-   "word": null,
-   "hook": null,
-   "publish_at": null,
-   "detail": "the run stopped; see its log",
-   "took": 6.0
   }
  ],
- "updated": "2026-12-17T15:18:38+00:00"
+ "updated": "2026-12-18T02:36:29+00:00"
 }
